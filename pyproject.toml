@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "axor-memory-sqlite"
-version = "0.3.0"
+version = "0.3.1"
 description = "SQLite memory provider for axor-core"
 readme = "README.md"
 license = { text = "MIT" }
@@ -24,7 +24,7 @@ dependencies = [
     # nothing here constructs a STRICT governor; measured against an installed
     # 0.12.0 — 16 tests pass. The floor is unchanged: this bump widens what may
     # resolve, it does not claim the versions between were re-measured.
-    "axor-core>=0.6.0,<0.13",
+    "axor-core>=0.6.0,<0.14",
 ]
 
 [project.optional-dependencies]
