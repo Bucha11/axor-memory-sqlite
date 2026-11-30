@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.1 — 2026-12-01
+
+### Changed
+- **Works with today's axor-core** (up to 0.13). The 0.3.0 on PyPI pinned
+  `axor-core<0.7`, so it could not be installed next to current Axor packages
+  (`axor-langchain[memory]` did not resolve).
+
 ## 0.2.0 — 2026-04-29
 
 ### Added
